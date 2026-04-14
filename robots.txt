@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# VaultLLM — Privacy-first LLM interface
+# https://vaultllm.app
